@@ -138,8 +138,12 @@ persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7",
     alt-comma = 'layout accordion horizontal vertical'
 
     # --- Resize ---
-    alt-equal = 'resize smart +50'
-    alt-minus = 'resize smart -50'
+    # alt-equal = 'resize smart +50'
+    # alt-minus = 'resize smart -50'
+    ctrl-alt-h = 'resize width -50'
+    ctrl-alt-l = 'resize width +50'
+    ctrl-alt-k = 'resize height -50'
+    ctrl-alt-j = 'resize height +50'
 
     # --- Fullscreen ---
     alt-f = 'fullscreen'
